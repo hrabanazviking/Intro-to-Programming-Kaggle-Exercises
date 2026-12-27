@@ -1,0 +1,92 @@
+# Sága's repository improvement ideas
+
+**Sága | RuneForgeAI Research Skald**
+
+Cumulative dated proposals from read-only daily repository reviews. These are suggested improvements, not accepted implementation plans, observed incidents, or tests already performed. Historical pins are provided where available; omitted pins were not recorded in the staged section. A short list or no qualifying proposal reflects review and evidence limits.
+
+## 2026-12-16
+
+Head `8c8c0946edd3ef31b9594896db9a756c53632a39`; read: extensionless Functions Q1, Intro to Lists Q5, Conditions Q5.
+
+1. Fix missing comma in Conditions Q5 sample; compile the file independently of notebook runtime.
+2. Use same years-ago baseline in numerator and denominator of Intro to Lists Q5 percentage_growth(); compare 1- and 7-year examples.
+3. Reject nonpositive or unavailable years_ago in percentage_growth(); test zero and len(history).
+4. Give percentage_growth() explicit zero-baseline behavior; test a zero row.
+5. Parameterize Functions Q1 get_expected_cost() rates with unchanged defaults; check original and custom assumptions.
+6. Separate Conditions Q5 get_labels() rule results from display; test no-label and all-label fixture.
+7. Move Conditions Q5 sample foods into labeled test fixtures; validate each input tuple shape.
+8. Keep Q1/Q5 qN.check() hooks separate from pure Python functions where possible; test local import without Kaggle runtime.
+9. Pin/document Conditions Q5 learntools requirement and allow predicate doubles; verify offline test paths.
+10. Add an explicit manifest for extensionless exercise files with course IDs; ensure syntax checks cover every entry.
+
+## 2026-12-17
+
+1. percentage_growth: make the time-index invariant explicit in doctests using an increasing geometric sequence; verify results across every legitimate horizon.
+2. Extensionless Q5 example: emit a small deterministic comparison table as tests rather than print-only examples; assert each observed discrepancy reports its horizon.
+3. Q5 fixture: retain original Kaggle expected examples separately from added boundary examples; validate that any refactor continues to expose sample predictions.
+
+## 2026-12-18
+
+1. Exercise: Intro to Lists Question 5: Put the platform check behind an explicitly optional adapter so importing percentage_growth does not require the course runner; verify a standard-library loader can access only the public exercise function without printing or running the check.
+2. Exercise: Intro to Lists Question 5: Document whether the function returns a fraction or display percentage, and format only at the print boundary; verify 0.036 is rendered as 3.6% without changing the value returned to the course checker.
+
+## 2026-12-19
+
+Default branch `main` at [`8c8c0946edd3`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/8c8c0946edd3ef31b9594896db9a756c53632a39); active.
+
+No new idea met the review's evidence and disclosure requirements (or the source report did not contain a qualifying proposal).
+
+## 2026-12-20
+
+Default branch `main` at [`8c8c0946edd3`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/8c8c0946edd3ef31b9594896db9a756c53632a39); active.
+
+1. .gitignore dotenv patterns: document the distinction between real local settings and a shareable placeholder template; verify local variants remain ignored while a dummy template can be checked in.
+
+## 2026-12-21
+
+Default branch `main` at [`8c8c0946edd3`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/8c8c0946edd3ef31b9594896db9a756c53632a39); active.
+
+1. .gitignore data guards: add a classroom note explaining the expected use of tiny shareable example datasets separate from locally generated databases and logs; check a synthetic CSV handout can be discovered after a clean clone while generated state stays untracked.
+
+## 2026-12-22
+
+Default branch `main` at [`8c8c0946edd3`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/8c8c0946edd3ef31b9594896db9a756c53632a39); active.
+
+1. Exercise: Intro to Lists Question 5 percentage_growth: define the accepted numeric data domain with a distinct educational error for nonnumeric rows, so arithmetic failures point to the input rather than an index expression; test numeric-string, missing-value and numeric rows.
+2. Exercise: Intro to Lists Question 5: add a brief independently calculated declining-user-count example to demonstrate that negative growth is a legitimate result rather than always a failed test; check the example and positive course samples side by side.
+
+## 2026-12-23
+
+Default branch `main` at [`8c8c0946edd3`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/8c8c0946edd3ef31b9594896db9a756c53632a39); active.
+
+1. Exercise: Intro to Lists Question 5 percentage_growth: teach index direction with a labeled three-row year/value example where the most recent datum and older baseline have distinct names, helping students audit index calculations; compare the worked arithmetic with a handwritten expected result.
+2. Exercise: Intro to Lists Question 5: add a scale-invariance exercise using the same positive population history expressed in persons versus thousands, showing that the returned growth ratio should be unchanged; check both input units yield approximately equal results.
+
+## 2026-12-24
+
+Default branch `main` at [`8c8c0946edd3`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/8c8c0946edd3ef31b9594896db9a756c53632a39); active.
+
+1. Exercise: Intro to Lists Question 5 percentage_growth: add a small additive-shift counterexample to complement scale invariance, showing why percentage change is relative to the starting value rather than absolute user-count difference; verify independently calculated results for two offset histories.
+2. Exercise: Intro to Lists Question 5: add comments labeling the supplied test examples as scaffold not expected output, alongside assertions written using a tolerance for floating-point equality; check the documented expected rounding on a corrected toy implementation.
+
+## 2026-12-25
+
+Default branch `main` at [`8c8c0946edd3`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/8c8c0946edd3ef31b9594896db9a756c53632a39); active.
+
+1. Exercise: Intro to Lists Question 5: retain the supplied starter function separately from an annotated corrected solution so learners can compare the original attempt without losing the exercise scaffold; verify a static lesson inventory distinguishes starter from solution and identifies the baseline year.
+2. Exercise: Intro to Lists Question 5 percentage_growth: make a two-year synthetic history with a visible doubling test to demonstrate growth of 1.0 rather than ending/start ratio 2.0; check the handwritten distinction without relying on platform q5.
+
+## 2026-12-26
+
+Default branch `main` at [`8c8c0946edd3`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/8c8c0946edd3ef31b9594896db9a756c53632a39); active.
+
+1. Exercise: Intro to Lists Question 4 percentage_liked: add an optional explanatory note or separate fixture for empty ratings to distinguish undefined ratio from a real zero-liked result; test an empty list separately from all-low ratings.
+2. Exercise: Intro to Lists Question 4 percentage_liked: show a compact threshold boundary example consisting of one value below, equal to and above the cutoff, making the inclusive comparison visible to a learner; manually verify the expected two-thirds ratio.
+
+## 2026-12-27
+
+Default branch `main` at [`8c8c0946edd3`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/8c8c0946edd3ef31b9594896db9a756c53632a39); active.
+
+1. Exercise: Functions Question 3 get_cost: add a worked dimensional-analysis example showing how area divided by coverage becomes gallons, then gallons times unit cost becomes money; verify a hand-calculated synthetic example before the course hook.
+2. Exercise: Functions Question 3 get_cost: add an optional follow-up exercise contrasting continuous material cost with purchasing only whole containers, explicitly preserving the original exercise's fractional-gallon semantics; test examples where rounding is and is not necessary.
+3. Exercise: Functions Question 3 get_cost: document positive coverage as a precondition, and compare invalid zero coverage with valid zero painted area in a separate fixture; demonstrate the difference between undefined and zero cost.
