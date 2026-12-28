@@ -90,3 +90,13 @@ Default branch `main` at [`8c8c0946edd3`](https://github.com/hrabanazviking/Intr
 1. Exercise: Functions Question 3 get_cost: add a worked dimensional-analysis example showing how area divided by coverage becomes gallons, then gallons times unit cost becomes money; verify a hand-calculated synthetic example before the course hook.
 2. Exercise: Functions Question 3 get_cost: add an optional follow-up exercise contrasting continuous material cost with purchasing only whole containers, explicitly preserving the original exercise's fractional-gallon semantics; test examples where rounding is and is not necessary.
 3. Exercise: Functions Question 3 get_cost: document positive coverage as a precondition, and compare invalid zero coverage with valid zero painted area in a separate fixture; demonstrate the difference between undefined and zero cost.
+
+## 2026-12-28
+
+Default branch `main` at [`818fbe3071ae`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/818fbe3071ae6f8db6a43084c3837821b629a592); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: code/static analysis.
+
+1. Exercise: Intro to Lists Question 5 percentage_growth: add a regression exercise that teaches equal latest and chosen baseline should return exactly zero regardless of intermediate values, using two different synthetic histories; compare expected zero without changing the original Kaggle checker.
+
+Limitations: Only exact Intro to Lists exercise was retrieved; other guessed exercise paths unavailable. No tests run.
