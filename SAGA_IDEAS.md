@@ -100,3 +100,18 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: code/static a
 1. Exercise: Intro to Lists Question 5 percentage_growth: add a regression exercise that teaches equal latest and chosen baseline should return exactly zero regardless of intermediate values, using two different synthetic histories; compare expected zero without changing the original Kaggle checker.
 
 Limitations: Only exact Intro to Lists exercise was retrieved; other guessed exercise paths unavailable. No tests run.
+
+## 2026-12-29
+
+Default branch `main` at [`e07aa928cfe8`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/e07aa928cfe882856e2a53cb1b88cd455d042b99); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Code examples: extensionless Conditions and Conditional Statements Q2 and Q4.
+
+1. Exercise: Conditions and Conditional Statements Question 2 cost_of_project: include paired same-length engraving examples with different gold selection, showing branch effects independently of string content; calculate both expected values independently.
+2. Exercise: Conditions and Conditional Statements Question 2 cost_of_project: include empty engraving for both materials to demonstrate fixed base charges; check both explicit expected amounts.
+3. Exercise: Conditions and Conditional Statements Question 2 cost_of_project: explain Boolean input rather than treating arbitrary truthy values as beginner-approved material selectors; compare valid True and False examples with an out-of-domain input.
+4. Exercise: Conditions and Conditional Statements Question 4 get_phone_bill: add a threshold table at just below, exactly at and just above 15 GB to expose boundary arithmetic; compare independently computed totals.
+5. Exercise: Conditions and Conditional Statements Question 4 get_phone_bill: clarify whether fractional GB is accepted and test one fractional interval only if the intended contract supports it; avoid teaching an unstated rounding rule.
+6. Exercise: Conditions and Conditional Statements Question 4 get_phone_bill: separate optional local example assertions from Kaggle's q4.check() harness call so classroom comparison works outside the notebook without changing its starter semantics.
+
+Limitations: Static source review only; no tests executed or code changed.
