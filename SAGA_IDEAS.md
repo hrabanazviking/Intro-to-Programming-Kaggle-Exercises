@@ -115,3 +115,44 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Code examples
 6. Exercise: Conditions and Conditional Statements Question 4 get_phone_bill: separate optional local example assertions from Kaggle's q4.check() harness call so classroom comparison works outside the notebook without changing its starter semantics.
 
 Limitations: Static source review only; no tests executed or code changed.
+
+
+## 2026-12-30
+
+Default branch `main` at [`db92f49b0359`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/db92f49b0359195ae570644c15ac38c9999a3382); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned static review: Exercise: Intro to Lists Question 1, Exercise: Intro to Lists Question 2, Exercise: Intro to Lists Question 3, Exercise: Intro to Lists Question 4, Exercise: Intro to Lists Question 5; cumulative SAGA_IDEAS.md reviewed. Second sample: five Data Types teaching exercises.
+
+1. **Exercise: Intro to Lists Question 1** — Add a labeled independent example that retains an immutable original menu and compares the two mutations.
+   - Payoff: Learners see Python in-place behavior and intended final ordering.
+   - Check: Manually compare before/after fixture lists.
+2. **Exercise: Intro to Lists Question 2** — Add a hand-calculation exercise using seven known values with a different last week.
+   - Payoff: Makes the two slicing directions assessable independently of supplied answers.
+   - Check: Verify the two expected means and extrema.
+3. **Exercise: Intro to Lists Question 3** — Add a delimiter example containing an empty field to teach the difference between splitting and filtering.
+   - Payoff: Students can anticipate literal separator behavior.
+   - Check: Check an invented comma-separated string with adjacent separators.
+4. **Exercise: Intro to Lists Question 4 percentage_liked** — Provide a generator-based comparison exercise with count and denominator tracked in one pass.
+   - Payoff: Demonstrates how memory requirements differ from building a Boolean list.
+   - Check: Compare same nonempty ratings in both examples.
+5. **Exercise: Intro to Lists Question 4 percentage_liked** — Add a permutation-invariance test around the inclusive rating threshold.
+   - Payoff: Clarifies that the ratio depends on counts, not sequence order.
+   - Check: Manually evaluate synthetic ratings before and after rotation.
+6. **Exercise: Data Types Question 1** — Add a side-by-side annotated result table distinguishing truncation toward zero from flooring for negative input.
+   - Payoff: The shown conversions teach the actual direction, not just observed values.
+   - Check: Hand-check -3.94535, -2.19774 and positive control.
+7. **Exercise: Data Types Question 2** — Add a paired demonstration of Boolean multiplication by False and numeric zero for string and scalar types.
+   - Payoff: Clarifies result type differences in addition to equal emptiness.
+   - Check: Check string type and length versus integer and float zero values.
+8. **Exercise: Data Types Question 3 get_expected_cost** — Create a separately labeled comparison exercise varying basement independently while keeping bed and bath counts constant.
+   - Payoff: Makes the Boolean coefficient's contribution visible without needing course validation.
+   - Check: Hand-calculate no-basement and basement examples with equal bed/bath counts.
+9. **Exercise: Data Types Question 4** — Add a small truth table connecting Boolean summation to count-of-true use rather than treating Boolean values as merely numbers.
+   - Payoff: Students can transfer the observed pattern to simple aggregations.
+   - Check: Compare an invented four-element Boolean list with its count of true values.
+10. **Exercise: Data Types Question 5 cost_of_project** — Add an annotated branch-equivalent solution next to the arithmetic Boolean version without editing the starter.
+   - Payoff: Teaches two ways to express the same conditional prices and helps identify the fixed and per-character terms.
+   - Check: Hand-check both formulas using empty and two-character engravings for each material.
+
+Coverage note: Ten short original teaching exercises reviewed; keep course scaffold unchanged. No tests executed.
+
