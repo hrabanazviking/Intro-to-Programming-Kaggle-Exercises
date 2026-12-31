@@ -156,3 +156,25 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Pinned static
 
 Coverage note: Ten short original teaching exercises reviewed; keep course scaffold unchanged. No tests executed.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`5c9cc7541923`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/5c9cc75419236b07ce70ef7ae6cda7eba27b4606); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **Exercise: Functions Question 2** — Add a separate table pairing each positional call with its named bedroom and bathroom arguments from the exercise context
+   - Payoff: Avoids confusing same total room count with same priced features
+   - Check: Compare the two reversed argument cases using the course formula
+2. **Exercise: Functions Question 3 get_cost** — Add a scaling-invariance example doubling both area inputs while coverage and unit price stay fixed
+   - Payoff: Students can reason about degree-one cost dependence
+   - Check: Hand-check a synthetic original and doubled input
+3. **Exercise: Conditions and Conditional Statements Question 1 get_grade** — Add labeled fixtures at each grade boundary and immediately below it
+   - Payoff: Makes strict inequalities and contiguous grade bands explicit
+   - Check: Hand-check 59,60,69,70,79,80,89,90
+4. **Exercise: Conditions and Conditional Statements Question 1 get_grade** — Include a separate table-driven alternative exercise that derives labels from descending thresholds without changing the original course code
+   - Payoff: Introduces data-driven conditional logic
+   - Check: Compare each grade band and exact endpoint against the original
+
+Coverage note: 4 qualifying public proposals; bounded sample, no code changes or tests executed.
