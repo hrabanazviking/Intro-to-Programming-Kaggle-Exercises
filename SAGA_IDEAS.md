@@ -178,3 +178,25 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Compare each grade band and exact endpoint against the original
 
 Coverage note: 4 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`99ee9427c9fe`](https://github.com/hrabanazviking/Intro-to-Programming-Kaggle-Exercises/tree/99ee9427c9fe966d31576d5a8e90137b88cc928a); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **Exercise: Arithmetic and Variables Question 2** — Output formatting: Add a standalone teaching example comparing single print, multiple print arguments and f-string with identical final text.
+   - Payoff: Shows formatting choices without disturbing course completion call.
+   - Check: Compare captured mock stdout for the three forms..
+2. **Exercise: Functions Question 2** — Call result collection: Provide separate exercise using a list of argument pairs and list of computed outputs in original order.
+   - Payoff: Introduces grouping repeated calls without changing supplied solution.
+   - Check: Check four output positions match explicit call order..
+3. **Exercise: Data Types Question 5** — String length concept: Add optional discussion of how Python string length counts characters versus encoded byte length, not assuming billing semantics outside exercise.
+   - Payoff: Clarifies interpretation of multilingual synthetic engravings.
+   - Check: Compare length and UTF-8 size of ASCII and accented examples..
+4. **Exercise: Intro to Lists Question 5** — Baseline domain: Add explicit exercise on when a zero baseline makes relative growth undefined versus valid zero change from nonzero baseline.
+   - Payoff: Teaches meaningful arithmetic domain handling.
+   - Check: Two small hand-checked histories, one baseline zero..
+
+Coverage note: 4 qualifying public proposals; bounded sample, no code changes or tests executed.
